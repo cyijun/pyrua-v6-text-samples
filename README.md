@@ -1,10 +1,26 @@
 # pyrua-v6-text-samples
 
-Stratified text-only trajectory index samples drawn from the frozen `V6-Official-v1.0` PyRUA-Coder training snapshot (`2,419` unique deduplicated trajectories: `1,369` LIBERO + `1,050` RoboDojo).
+Text-only trainable trajectory indexes and stratified samples from the frozen `V6-Official-v1.0` PyRUA-Coder training snapshot (`2,419` unique deduplicated trajectories: `1,369` LIBERO + `1,050` RoboDojo).
 
 No PNG frames are included in this repository. Images are represented strictly by their 64-character SHA-256 content hashes in `initial` and `trace[*].images`.
 
 ## Files
+
+### Full Trainable Text Indexes (`tar.gz`, no images)
+
+- `data/v6_official_v1_0_nodup.jsonl.tar.gz` (`12.38 MiB` compressed / `77.92 MiB` uncompressed) — full deduplicated `V6-Official-v1.0` training index (`2,419` unique trajectories: `1,364` LIBERO pos + `5` LIBERO long neg + `1,030` RoboDojo pos + `20` RoboDojo long neg)
+- `data/v6_official_v1_0_balanced.jsonl.tar.gz` (`18.12 MiB` compressed / `98.21 MiB` uncompressed) — tiered difficulty-balanced variant (`2,963` trajectories: `1,369` LIBERO + `1,594` RoboDojo)
+- `data/dataset_manifest_v6_official_v1_0.json` — dataset manifest (counts, per-task distribution, purity & zero-leakage audit metadata)
+- `data/SHA256SUMS` — SHA-256 checksums for the archives and manifest
+
+Extract with:
+
+```bash
+tar -xzf data/v6_official_v1_0_nodup.jsonl.tar.gz
+tar -xzf data/v6_official_v1_0_balanced.jsonl.tar.gz
+```
+
+### Quick-Browse Stratified Samples (20 trajectories, uncompressed)
 
 - `data/libero_10.jsonl` — 10 LIBERO trajectories (9 positive across all 4 base suites and all 4 PRO perturbation types + 1 long honest-fail negative anchor)
 - `data/robodojo_10.jsonl` — 10 RoboDojo trajectories (9 positive spanning difficulty tiers S1–S7 + 1 long honest-fail negative anchor)

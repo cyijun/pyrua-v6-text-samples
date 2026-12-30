@@ -1,0 +1,1062 @@
+{
+  "dataset_version": "V6-Official-v1.0",
+  "frozen_date": "2026-12-29",
+  "oss_snapshot_dir": "<oss-dataset-path>",
+  "coder_prefix_sha256": "ee0b7a488894b32e0c260b9c8b71a92af65fb327d7e32ef3d9d95cae9f8c67b6",
+  "coder_prefix_sha256_verified": true,
+  "variants": {
+    "nodup": {
+      "variant": "v6_official_v1_0_nodup",
+      "filename": "v6_official_v1_0_nodup.jsonl",
+      "sha256": "ca715ba8d7c01a50c2e3eac1a6b384893dc5e993f7e49bf79967bb73ae4bd5c6",
+      "bytes": 81715941,
+      "total_trajs": 2419,
+      "libero_pos_count": 1364,
+      "libero_neg_count": 5,
+      "dojo_pos_count": 1030,
+      "dojo_neg_count": 20,
+      "robodojo_dup_trajs": 0,
+      "proaug": {
+        "libero_total": 1369,
+        "paraphrased": 205,
+        "paraphrase_pct": 14.97,
+        "paraphrase_rules": {
+          "polite_prefix": 86,
+          "put_both": 20,
+          "put_and_put": 5,
+          "put_and_close": 11,
+          "pick_and_place": 27,
+          "put_single": 37,
+          "push_single": 4,
+          "turn_on_single": 4,
+          "open_single": 9,
+          "turn_off_single": 1,
+          "turn_on_and_put": 1
+        },
+        "drop_eligible": 1671,
+        "dropped_midframe": 167,
+        "drop_pct": 9.99
+      },
+      "pool_counts": {
+        "libero:pos:libero_v3_pure_official": 64,
+        "libero:pos:item390_cap_prim_120": 118,
+        "libero:pos:rft_iter3_b1to4_onpolicy": 211,
+        "libero:pos:v5_clean_visual_backfill": 950,
+        "libero:pos:libero_clean_floor_upweight": 21,
+        "libero:neg:B": 5,
+        "dojo:pos:h347_l20": 678,
+        "dojo:pos:item337_clean": 254,
+        "dojo:pos:h347_wave": 94,
+        "dojo:pos:manifest_v1_clean": 4,
+        "dojo:neg:dojo_item347_long_neg": 17,
+        "dojo:neg:dojo_neg": 3
+      },
+      "zero_leak_and_purity": {
+        "eval_400_overlap": 0,
+        "sealed_4383_overlap": 0,
+        "rd_eval49_overlap": 0,
+        "rd_strat54_overlap": 0,
+        "rd_split0_count": 0,
+        "early_quit_libero_anchors": 0,
+        "comment_violations": 0,
+        "def_violations": 0,
+        "magic_violations": 0,
+        "hardcoded_3d_violations": 0,
+        "robodojo_dup_trajs": 0
+      }
+    },
+    "balanced": {
+      "variant": "v6_official_v1_0_balanced",
+      "filename": "v6_official_v1_0_balanced.jsonl",
+      "sha256": "1d0cb3b63d7c1cc5886a9da0507d92ffaade39cb3b868e66a1835b5250c91cd4",
+      "bytes": 102994053,
+      "total_trajs": 2963,
+      "libero_pos_count": 1364,
+      "libero_neg_count": 5,
+      "dojo_pos_count": 1574,
+      "dojo_neg_count": 20,
+      "robodojo_dup_trajs": 632,
+      "proaug": {
+        "libero_total": 1369,
+        "paraphrased": 205,
+        "paraphrase_pct": 14.97,
+        "paraphrase_rules": {
+          "polite_prefix": 86,
+          "put_both": 20,
+          "put_and_put": 5,
+          "put_and_close": 11,
+          "pick_and_place": 27,
+          "put_single": 37,
+          "push_single": 4,
+          "turn_on_single": 4,
+          "open_single": 9,
+          "turn_off_single": 1,
+          "turn_on_and_put": 1
+        },
+        "drop_eligible": 2212,
+        "dropped_midframe": 221,
+        "drop_pct": 9.99
+      },
+      "pool_counts": {
+        "libero:pos:libero_v3_pure_official": 64,
+        "libero:pos:item390_cap_prim_120": 118,
+        "libero:pos:rft_iter3_b1to4_onpolicy": 211,
+        "libero:pos:v5_clean_visual_backfill": 950,
+        "libero:pos:libero_clean_floor_upweight": 21,
+        "libero:neg:B": 5,
+        "dojo:pos:h347_l20": 1111,
+        "dojo:pos:item337_clean": 407,
+        "dojo:pos:h347_wave": 56,
+        "dojo:neg:dojo_item347_long_neg": 17,
+        "dojo:neg:dojo_neg": 3
+      },
+      "zero_leak_and_purity": {
+        "eval_400_overlap": 0,
+        "sealed_4383_overlap": 0,
+        "rd_eval49_overlap": 0,
+        "rd_strat54_overlap": 0,
+        "rd_split0_count": 0,
+        "early_quit_libero_anchors": 0,
+        "comment_violations": 0,
+        "def_violations": 0,
+        "magic_violations": 0,
+        "hardcoded_3d_violations": 0,
+        "robodojo_dup_trajs": 632
+      }
+    }
+  },
+  "robodojo_54_task_inventory": {
+    "total_canonical_tasks": 54,
+    "covered_tasks_gt0": 53,
+    "learnable_ge5_count": 48,
+    "deferred_extreme_lt5_count": 6,
+    "deferred_extreme_tasks": [
+      {
+        "task": "hang_mugs",
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 4,
+        "balanced_count": 4
+      },
+      {
+        "task": "hang_mugs_random",
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 1,
+        "balanced_count": 1
+      },
+      {
+        "task": "store_laptop_and_headphones",
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 1,
+        "balanced_count": 1
+      },
+      {
+        "task": "store_laptop_and_headphones_random",
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 3,
+        "balanced_count": 3
+      },
+      {
+        "task": "store_tools_in_toolbox",
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 0,
+        "balanced_count": 0
+      },
+      {
+        "task": "sweep_blocks_random",
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 2,
+        "balanced_count": 2
+      }
+    ],
+    "per_task_54": {
+      "align_blocks": {
+        "tier": "S1_easy",
+        "nodup_1x_count": 28,
+        "balanced_count": 20,
+        "status": "learnable_ge5"
+      },
+      "arrange_largest_number": {
+        "tier": "Med_S2_S3Reg",
+        "nodup_1x_count": 14,
+        "balanced_count": 21,
+        "status": "learnable_ge5"
+      },
+      "arrange_largest_number_random": {
+        "tier": "Med_S2_S3Reg",
+        "nodup_1x_count": 20,
+        "balanced_count": 30,
+        "status": "learnable_ge5"
+      },
+      "build_tower": {
+        "tier": "S1_easy",
+        "nodup_1x_count": 29,
+        "balanced_count": 20,
+        "status": "learnable_ge5"
+      },
+      "classify_objects": {
+        "tier": "Med_S2_S3Reg",
+        "nodup_1x_count": 41,
+        "balanced_count": 36,
+        "status": "learnable_ge5"
+      },
+      "classify_objects_by_language": {
+        "tier": "Med_S2_S3Reg",
+        "nodup_1x_count": 18,
+        "balanced_count": 27,
+        "status": "learnable_ge5"
+      },
+      "cover_blocks": {
+        "tier": "Med_S2_S3Reg",
+        "nodup_1x_count": 40,
+        "balanced_count": 36,
+        "status": "learnable_ge5"
+      },
+      "deposit_coin": {
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 15,
+        "balanced_count": 38,
+        "status": "learnable_ge5"
+      },
+      "fasten_screws": {
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 23,
+        "balanced_count": 48,
+        "status": "learnable_ge5"
+      },
+      "fill_egg_holder": {
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 15,
+        "balanced_count": 38,
+        "status": "learnable_ge5"
+      },
+      "fill_pen_holder": {
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 14,
+        "balanced_count": 35,
+        "status": "learnable_ge5"
+      },
+      "fold_clothes": {
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 22,
+        "balanced_count": 48,
+        "status": "learnable_ge5"
+      },
+      "fold_clothes_random": {
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 21,
+        "balanced_count": 48,
+        "status": "learnable_ge5"
+      },
+      "general_pickup": {
+        "tier": "S1_easy",
+        "nodup_1x_count": 30,
+        "balanced_count": 20,
+        "status": "learnable_ge5"
+      },
+      "hang_mugs": {
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 4,
+        "balanced_count": 4,
+        "status": "deferred_extreme_lt5"
+      },
+      "hang_mugs_random": {
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 1,
+        "balanced_count": 1,
+        "status": "deferred_extreme_lt5"
+      },
+      "imitate_sorting_sequence": {
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 13,
+        "balanced_count": 32,
+        "status": "learnable_ge5"
+      },
+      "insert_key": {
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 7,
+        "balanced_count": 18,
+        "status": "learnable_ge5"
+      },
+      "insert_tubes": {
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 22,
+        "balanced_count": 48,
+        "status": "learnable_ge5"
+      },
+      "make_kong": {
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 23,
+        "balanced_count": 48,
+        "status": "learnable_ge5"
+      },
+      "make_toast": {
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 12,
+        "balanced_count": 30,
+        "status": "learnable_ge5"
+      },
+      "make_toast_random": {
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 16,
+        "balanced_count": 40,
+        "status": "learnable_ge5"
+      },
+      "match_and_pick_from_conveyor": {
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 15,
+        "balanced_count": 38,
+        "status": "learnable_ge5"
+      },
+      "organize_table": {
+        "tier": "Med_S2_S3Reg",
+        "nodup_1x_count": 19,
+        "balanced_count": 28,
+        "status": "learnable_ge5"
+      },
+      "pack_objects_into_box": {
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 11,
+        "balanced_count": 28,
+        "status": "learnable_ge5"
+      },
+      "pack_objects_into_box_random": {
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 7,
+        "balanced_count": 18,
+        "status": "learnable_ge5"
+      },
+      "pick_from_conveyor_by_image": {
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 15,
+        "balanced_count": 38,
+        "status": "learnable_ge5"
+      },
+      "play_Xylophone": {
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 21,
+        "balanced_count": 48,
+        "status": "learnable_ge5"
+      },
+      "play_stacking_toy": {
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 5,
+        "balanced_count": 12,
+        "status": "learnable_ge5"
+      },
+      "play_tic_tac_toe": {
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 24,
+        "balanced_count": 48,
+        "status": "learnable_ge5"
+      },
+      "plug_in_charger": {
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 5,
+        "balanced_count": 12,
+        "status": "learnable_ge5"
+      },
+      "pour_balls_into_vase": {
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 22,
+        "balanced_count": 48,
+        "status": "learnable_ge5"
+      },
+      "pour_by_language": {
+        "tier": "Med_S2_S3Reg",
+        "nodup_1x_count": 19,
+        "balanced_count": 28,
+        "status": "learnable_ge5"
+      },
+      "pour_liquid_into_cup": {
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 16,
+        "balanced_count": 40,
+        "status": "learnable_ge5"
+      },
+      "pour_liquid_into_cup_random": {
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 19,
+        "balanced_count": 48,
+        "status": "learnable_ge5"
+      },
+      "press_by_number": {
+        "tier": "Med_S2_S3Reg",
+        "nodup_1x_count": 15,
+        "balanced_count": 22,
+        "status": "learnable_ge5"
+      },
+      "push_T": {
+        "tier": "Med_S2_S3Reg",
+        "nodup_1x_count": 32,
+        "balanced_count": 36,
+        "status": "learnable_ge5"
+      },
+      "push_T_random": {
+        "tier": "Med_S2_S3Reg",
+        "nodup_1x_count": 34,
+        "balanced_count": 36,
+        "status": "learnable_ge5"
+      },
+      "put_bottles_into_dustbin": {
+        "tier": "Med_S2_S3Reg",
+        "nodup_1x_count": 26,
+        "balanced_count": 36,
+        "status": "learnable_ge5"
+      },
+      "solve_equation": {
+        "tier": "Med_S2_S3Reg",
+        "nodup_1x_count": 23,
+        "balanced_count": 34,
+        "status": "learnable_ge5"
+      },
+      "sort_nesting_dolls_by_size": {
+        "tier": "Med_S2_S3Reg",
+        "nodup_1x_count": 12,
+        "balanced_count": 18,
+        "status": "learnable_ge5"
+      },
+      "sort_nesting_dolls_by_size_random": {
+        "tier": "Med_S2_S3Reg",
+        "nodup_1x_count": 26,
+        "balanced_count": 36,
+        "status": "learnable_ge5"
+      },
+      "stack_blocks": {
+        "tier": "S1_easy",
+        "nodup_1x_count": 41,
+        "balanced_count": 20,
+        "status": "learnable_ge5"
+      },
+      "stack_blocks_by_language": {
+        "tier": "Med_S2_S3Reg",
+        "nodup_1x_count": 29,
+        "balanced_count": 36,
+        "status": "learnable_ge5"
+      },
+      "stack_blocks_random": {
+        "tier": "S1_easy",
+        "nodup_1x_count": 23,
+        "balanced_count": 20,
+        "status": "learnable_ge5"
+      },
+      "stack_bowls": {
+        "tier": "S1_easy",
+        "nodup_1x_count": 39,
+        "balanced_count": 20,
+        "status": "learnable_ge5"
+      },
+      "stack_bowls_random": {
+        "tier": "S1_easy",
+        "nodup_1x_count": 25,
+        "balanced_count": 20,
+        "status": "learnable_ge5"
+      },
+      "store_laptop_and_headphones": {
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 1,
+        "balanced_count": 1,
+        "status": "deferred_extreme_lt5"
+      },
+      "store_laptop_and_headphones_random": {
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 3,
+        "balanced_count": 3,
+        "status": "deferred_extreme_lt5"
+      },
+      "store_tools_in_toolbox": {
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 0,
+        "balanced_count": 0,
+        "status": "deferred_extreme_lt5"
+      },
+      "swap_T": {
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 21,
+        "balanced_count": 48,
+        "status": "learnable_ge5"
+      },
+      "swap_blocks": {
+        "tier": "Med_S2_S3Reg",
+        "nodup_1x_count": 40,
+        "balanced_count": 36,
+        "status": "learnable_ge5"
+      },
+      "sweep_blocks": {
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 12,
+        "balanced_count": 30,
+        "status": "learnable_ge5"
+      },
+      "sweep_blocks_random": {
+        "tier": "Hard_S4toS7_S3Hard",
+        "nodup_1x_count": 2,
+        "balanced_count": 2,
+        "status": "deferred_extreme_lt5"
+      }
+    }
+  },
+  "global_hardcoded_3d_cleanup": {
+    "total_hardcoded_3d_dropped_all_sources": 942,
+    "v3_libero_dropped_hc": 936,
+    "cap_prim_120_dropped_hc": 2,
+    "rft_b1to4_dropped_hc": 0,
+    "v5_libero_backfill_skipped_hc": 1,
+    "robodojo_dropped_hc": 3,
+    "v5_libero_backfilled": 950,
+    "libero_floor_upweighted": 21,
+    "per_task_libero_40": {
+      "libero_spatial::t0": {
+        "v3_dropped_hc": 15,
+        "base_clean_v3_cp_rft": 7,
+        "v5_backfilled": 23,
+        "floor_upweighted": 0,
+        "final_clean": 30
+      },
+      "libero_spatial::t1": {
+        "v3_dropped_hc": 14,
+        "base_clean_v3_cp_rft": 5,
+        "v5_backfilled": 25,
+        "floor_upweighted": 0,
+        "final_clean": 30
+      },
+      "libero_spatial::t2": {
+        "v3_dropped_hc": 15,
+        "base_clean_v3_cp_rft": 4,
+        "v5_backfilled": 26,
+        "floor_upweighted": 0,
+        "final_clean": 30
+      },
+      "libero_spatial::t3": {
+        "v3_dropped_hc": 13,
+        "base_clean_v3_cp_rft": 5,
+        "v5_backfilled": 25,
+        "floor_upweighted": 0,
+        "final_clean": 30
+      },
+      "libero_spatial::t4": {
+        "v3_dropped_hc": 15,
+        "base_clean_v3_cp_rft": 2,
+        "v5_backfilled": 19,
+        "floor_upweighted": 0,
+        "final_clean": 21
+      },
+      "libero_spatial::t5": {
+        "v3_dropped_hc": 15,
+        "base_clean_v3_cp_rft": 4,
+        "v5_backfilled": 22,
+        "floor_upweighted": 0,
+        "final_clean": 26
+      },
+      "libero_spatial::t6": {
+        "v3_dropped_hc": 15,
+        "base_clean_v3_cp_rft": 1,
+        "v5_backfilled": 25,
+        "floor_upweighted": 0,
+        "final_clean": 26
+      },
+      "libero_spatial::t7": {
+        "v3_dropped_hc": 14,
+        "base_clean_v3_cp_rft": 5,
+        "v5_backfilled": 25,
+        "floor_upweighted": 0,
+        "final_clean": 30
+      },
+      "libero_spatial::t8": {
+        "v3_dropped_hc": 13,
+        "base_clean_v3_cp_rft": 6,
+        "v5_backfilled": 24,
+        "floor_upweighted": 0,
+        "final_clean": 30
+      },
+      "libero_spatial::t9": {
+        "v3_dropped_hc": 15,
+        "base_clean_v3_cp_rft": 3,
+        "v5_backfilled": 18,
+        "floor_upweighted": 0,
+        "final_clean": 21
+      },
+      "libero_object::t0": {
+        "v3_dropped_hc": 11,
+        "base_clean_v3_cp_rft": 5,
+        "v5_backfilled": 25,
+        "floor_upweighted": 0,
+        "final_clean": 30
+      },
+      "libero_object::t1": {
+        "v3_dropped_hc": 11,
+        "base_clean_v3_cp_rft": 4,
+        "v5_backfilled": 26,
+        "floor_upweighted": 0,
+        "final_clean": 30
+      },
+      "libero_object::t2": {
+        "v3_dropped_hc": 11,
+        "base_clean_v3_cp_rft": 4,
+        "v5_backfilled": 26,
+        "floor_upweighted": 0,
+        "final_clean": 30
+      },
+      "libero_object::t3": {
+        "v3_dropped_hc": 11,
+        "base_clean_v3_cp_rft": 5,
+        "v5_backfilled": 25,
+        "floor_upweighted": 0,
+        "final_clean": 30
+      },
+      "libero_object::t4": {
+        "v3_dropped_hc": 11,
+        "base_clean_v3_cp_rft": 5,
+        "v5_backfilled": 25,
+        "floor_upweighted": 0,
+        "final_clean": 30
+      },
+      "libero_object::t5": {
+        "v3_dropped_hc": 11,
+        "base_clean_v3_cp_rft": 5,
+        "v5_backfilled": 25,
+        "floor_upweighted": 0,
+        "final_clean": 30
+      },
+      "libero_object::t6": {
+        "v3_dropped_hc": 11,
+        "base_clean_v3_cp_rft": 4,
+        "v5_backfilled": 26,
+        "floor_upweighted": 0,
+        "final_clean": 30
+      },
+      "libero_object::t7": {
+        "v3_dropped_hc": 11,
+        "base_clean_v3_cp_rft": 2,
+        "v5_backfilled": 26,
+        "floor_upweighted": 0,
+        "final_clean": 28
+      },
+      "libero_object::t8": {
+        "v3_dropped_hc": 11,
+        "base_clean_v3_cp_rft": 3,
+        "v5_backfilled": 27,
+        "floor_upweighted": 0,
+        "final_clean": 30
+      },
+      "libero_object::t9": {
+        "v3_dropped_hc": 11,
+        "base_clean_v3_cp_rft": 4,
+        "v5_backfilled": 18,
+        "floor_upweighted": 0,
+        "final_clean": 22
+      },
+      "libero_goal::t0": {
+        "v3_dropped_hc": 18,
+        "base_clean_v3_cp_rft": 0,
+        "v5_backfilled": 25,
+        "floor_upweighted": 0,
+        "final_clean": 25
+      },
+      "libero_goal::t1": {
+        "v3_dropped_hc": 18,
+        "base_clean_v3_cp_rft": 5,
+        "v5_backfilled": 27,
+        "floor_upweighted": 0,
+        "final_clean": 32
+      },
+      "libero_goal::t2": {
+        "v3_dropped_hc": 18,
+        "base_clean_v3_cp_rft": 2,
+        "v5_backfilled": 30,
+        "floor_upweighted": 0,
+        "final_clean": 32
+      },
+      "libero_goal::t3": {
+        "v3_dropped_hc": 18,
+        "base_clean_v3_cp_rft": 5,
+        "v5_backfilled": 17,
+        "floor_upweighted": 0,
+        "final_clean": 22
+      },
+      "libero_goal::t4": {
+        "v3_dropped_hc": 18,
+        "base_clean_v3_cp_rft": 2,
+        "v5_backfilled": 30,
+        "floor_upweighted": 0,
+        "final_clean": 32
+      },
+      "libero_goal::t5": {
+        "v3_dropped_hc": 18,
+        "base_clean_v3_cp_rft": 2,
+        "v5_backfilled": 18,
+        "floor_upweighted": 0,
+        "final_clean": 20
+      },
+      "libero_goal::t6": {
+        "v3_dropped_hc": 18,
+        "base_clean_v3_cp_rft": 2,
+        "v5_backfilled": 28,
+        "floor_upweighted": 0,
+        "final_clean": 30
+      },
+      "libero_goal::t7": {
+        "v3_dropped_hc": 18,
+        "base_clean_v3_cp_rft": 2,
+        "v5_backfilled": 20,
+        "floor_upweighted": 0,
+        "final_clean": 22
+      },
+      "libero_goal::t8": {
+        "v3_dropped_hc": 18,
+        "base_clean_v3_cp_rft": 4,
+        "v5_backfilled": 28,
+        "floor_upweighted": 0,
+        "final_clean": 32
+      },
+      "libero_goal::t9": {
+        "v3_dropped_hc": 18,
+        "base_clean_v3_cp_rft": 4,
+        "v5_backfilled": 18,
+        "floor_upweighted": 0,
+        "final_clean": 22
+      },
+      "libero_10::t0": {
+        "v3_dropped_hc": 16,
+        "base_clean_v3_cp_rft": 0,
+        "v5_backfilled": 36,
+        "floor_upweighted": 0,
+        "final_clean": 36
+      },
+      "libero_10::t1": {
+        "v3_dropped_hc": 25,
+        "base_clean_v3_cp_rft": 0,
+        "v5_backfilled": 22,
+        "floor_upweighted": 0,
+        "final_clean": 22
+      },
+      "libero_10::t2": {
+        "v3_dropped_hc": 25,
+        "base_clean_v3_cp_rft": 0,
+        "v5_backfilled": 18,
+        "floor_upweighted": 4,
+        "final_clean": 22
+      },
+      "libero_10::t3": {
+        "v3_dropped_hc": 24,
+        "base_clean_v3_cp_rft": 0,
+        "v5_backfilled": 16,
+        "floor_upweighted": 6,
+        "final_clean": 22
+      },
+      "libero_10::t4": {
+        "v3_dropped_hc": 19,
+        "base_clean_v3_cp_rft": 0,
+        "v5_backfilled": 36,
+        "floor_upweighted": 0,
+        "final_clean": 36
+      },
+      "libero_10::t5": {
+        "v3_dropped_hc": 21,
+        "base_clean_v3_cp_rft": 7,
+        "v5_backfilled": 13,
+        "floor_upweighted": 2,
+        "final_clean": 22
+      },
+      "libero_10::t6": {
+        "v3_dropped_hc": 16,
+        "base_clean_v3_cp_rft": 10,
+        "v5_backfilled": 25,
+        "floor_upweighted": 0,
+        "final_clean": 35
+      },
+      "libero_10::t7": {
+        "v3_dropped_hc": 21,
+        "base_clean_v3_cp_rft": 0,
+        "v5_backfilled": 28,
+        "floor_upweighted": 0,
+        "final_clean": 28
+      },
+      "libero_10::t8": {
+        "v3_dropped_hc": 25,
+        "base_clean_v3_cp_rft": 0,
+        "v5_backfilled": 18,
+        "floor_upweighted": 4,
+        "final_clean": 22
+      },
+      "libero_10::t9": {
+        "v3_dropped_hc": 24,
+        "base_clean_v3_cp_rft": 1,
+        "v5_backfilled": 16,
+        "floor_upweighted": 5,
+        "final_clean": 22
+      }
+    }
+  },
+  "libero_v3_pure_official": {
+    "manifest_sha256": "857c439e550cd8eeafd6bb80a40e523001592ee14a64d2c5f25084defbda4046",
+    "admitted_clean_0hc": 64,
+    "stats": {
+      "sha256_verified": 1000,
+      "admitted": 1000
+    }
+  },
+  "item390_cap_prim_120": {
+    "manifest_used": "cap_prim_libero_120_v1_manifest.json",
+    "admitted": 118,
+    "failed_attempt_masked_episodes": 2,
+    "failed_attempt_masked_turns": 2,
+    "stats": {
+      "sha256_verified": 120,
+      "admitted": 120,
+      "failed_attempt_masked_episodes": 2,
+      "failed_attempt_masked_turns": 2,
+      "dropped_hardcoded_3d": 2
+    }
+  },
+  "rft_iter3_b1to4": {
+    "raw_count": 239,
+    "injected_unique": 211,
+    "skipped": {
+      "dup_trace": 28
+    },
+    "by_group": {
+      "base": 98,
+      "pro": 113
+    },
+    "by_batch": {
+      "batch1": 63,
+      "batch2": 72,
+      "batch3": 55,
+      "batch4": 21
+    }
+  },
+  "negative_calibration": {
+    "min_neg_turns": 10,
+    "filter_stats": {
+      "dropped_short_libero_neg": 49,
+      "kept_long_libero_neg": 5,
+      "kept_v5_dojo_neg": 7,
+      "dropped_hc_dojo_neg": 5,
+      "dropped_short_dojo_neg": 4
+    },
+    "libero_long_negs": 5,
+    "v5_dojo_negs_kept": 3,
+    "item347_dojo_long_negs": 17,
+    "total_negs": 25
+  },
+  "robodojo_expansion_sources": {
+    "v5_base": {
+      "dropped_legacy_v5_base_all": 301,
+      "admitted": 0
+    },
+    "manifest_v1_clean": {
+      "clean_candidates": 4,
+      "accepted": 4
+    },
+    "item337_and_s39": {
+      "accepted": 259,
+      "dropped_monolithic_script": 2,
+      "dropped_hardcoded_3d": 3,
+      "dropped_turn_bounds": 8
+    },
+    "h347_waves_1_3": {
+      "accepted": 94
+    },
+    "h347_l20_waves_1_8": {
+      "accepted": 697,
+      "dropped_turn_bounds": 1
+    },
+    "store_tools_in_toolbox_exclusion_audit": {
+      "policy": "Option A: strict def_trajs=0 single-variable control (matching W12-SFT-V6-3B)",
+      "oss_source": "<oss-dataset-path>",
+      "excluded_count": 6,
+      "excluded_episodes": [
+        "sk__codex-s29-g0r__store_tools_in_toolbox__2_41__i31768.tar (hc3d=0, magic=0, def=True in 3 turns)",
+        "sk__codex-s31-g3__store_tools_in_toolbox__1_26__i52331.tar (hc3d=0, magic=0, def=True in 6 turns)",
+        "sk__codex-s31-g3__store_tools_in_toolbox__1_43__sri53125.tar (i53125.tar truncated; hc3d=0, magic=0, def=True in 5 turns)",
+        "sk__codex-s31-g3__store_tools_in_toolbox__2_37__i52511.tar (hc3d=0, magic=0, def=True in 7 turns)",
+        "sk__codex-s31-g6__store_tools_in_toolbox__1_42__i53195.tar (hc3d=0, magic=0, def=True in 3 turns)",
+        "sk__codex-s31-g7b__store_tools_in_toolbox__2_51__i54614.tar (hc3d=0, magic=0, def=True in 4 turns)"
+      ],
+      "other_oss_dirs_checked_count": 0,
+      "followup": "clean def=0 synthesis handled separately on L20"
+    }
+  },
+  "robodojo_gate_v3_quarantine": {
+    "drop_id_count": 24,
+    "dropped_count": 24,
+    "dropped_sample": [
+      "h347_l20__sk__ag-h347-l20w8-g1r5__match_and_pick_from_conveyor__1_25__i31861",
+      "h347_l20__sk__ag-h347-l20w8-g1r5__match_and_pick_from_conveyor__1_27__i32867",
+      "h347_l20__sk__ag-h347-l20w8-g1r5__match_and_pick_from_conveyor__1_28__i33070",
+      "h347_l20__sk__ag-h347-l20w8-g2r4__imitate_sorting_sequence__2_35__i27755",
+      "h347_l20__sk__ag-h347-l20w8-g2r4__imitate_sorting_sequence__2_36__i29304",
+      "h347_l20__sk__ag-h347-l20w8-g2r4__imitate_sorting_sequence__2_37__i29518",
+      "h347_l20__sk__ag-h347-l20w8-g3r5__sort_nesting_dolls_by_size_random__2_19__i30177",
+      "h347_l20__sk__agy-h347-l20w8-g1r28__pack_objects_into_box__2_20__i29687",
+      "h347_l20__sk__agy-h347-l20w8-g1r28__pack_objects_into_box__2_22__i30696",
+      "h347_l20__sk__agy-h347-l20w8-g1r28__pack_objects_into_box__2_26__i26419",
+      "h347_l20__sk__agy-h347-l20w8-g1r28__pack_objects_into_box__2_29__i28361",
+      "h347_l20__sk__agy-h347-l20w8-g1r28__pack_objects_into_box__2_50__i38340",
+      "h347_l20__sk__agy-h347-l20w8-g2r29__pick_from_conveyor_by_image__2_45__i41210",
+      "h347_l20__sk__dsh-h347-l20w8-g0r11__match_and_pick_from_conveyor__1_34__i55610",
+      "h347_l20__sk__dsh-h347-l20w8-g0r18__solve_equation__2_50__i77722",
+      "h347_l20__sk__dsh-h347-l20w8-g1r21__stack_blocks_random__1_400013__i77071",
+      "h347_l20__sk__dsh-h347-l20w8-g1r21__stack_blocks_random__1_400014__i77071",
+      "h347_l20__sk__dsh-h347-l20w8-g3r22__classify_objects_by_language__1_400008__i76339",
+      "h347_l20__sk__dsh-h347-l20w8-g3r22__classify_objects_by_language__1_400009__i75266",
+      "item337_clean__sk__agy-s34-g0__hang_mugs__1_20__i84751",
+      "item337_clean__sk__agy-s34-g0__hang_mugs__2_5__i84751",
+      "item337_clean__sk__agy-s35-g4__hang_mugs__1_29__i90243",
+      "item337_clean__sk__agy-s35-g4__hang_mugs__2_11__i90415",
+      "item337_clean__sk__codex-s36-g0__hang_mugs__1_24__i98876"
+    ]
+  },
+  "robodojo_tiered_balancing": {
+    "scheme": "w12_v6_clean_S1cap20_Medcap36_1p5x_Hardcap48_2p5x_ge5",
+    "unique_tasks_covered": 53,
+    "total_before_balancing": 1030,
+    "total_after_balancing": 1574,
+    "before_min_med_max": [
+      1,
+      19,
+      41
+    ],
+    "after_min_med_max": [
+      1,
+      32,
+      48
+    ],
+    "tier_summary": {
+      "S1_easy": {
+        "tasks": 7,
+        "before": 215,
+        "after": 140
+      },
+      "Med_S2_S3Reg": {
+        "tasks": 16,
+        "before": 408,
+        "after": 496
+      },
+      "Hard_S4toS7_S3Hard": {
+        "tasks": 30,
+        "before": 407,
+        "after": 938
+      }
+    },
+    "n_tasks_capped": 10,
+    "n_tasks_upsampled": 38,
+    "sparse_hard_no_dup": {
+      "hang_mugs": 4,
+      "hang_mugs_random": 1,
+      "store_laptop_and_headphones": 1,
+      "store_laptop_and_headphones_random": 3,
+      "sweep_blocks_random": 2
+    },
+    "per_task_before": {
+      "align_blocks": 28,
+      "arrange_largest_number": 14,
+      "arrange_largest_number_random": 20,
+      "build_tower": 29,
+      "classify_objects": 41,
+      "classify_objects_by_language": 18,
+      "cover_blocks": 40,
+      "deposit_coin": 15,
+      "fasten_screws": 23,
+      "fill_egg_holder": 15,
+      "fill_pen_holder": 14,
+      "fold_clothes": 22,
+      "fold_clothes_random": 21,
+      "general_pickup": 30,
+      "hang_mugs": 4,
+      "hang_mugs_random": 1,
+      "imitate_sorting_sequence": 13,
+      "insert_key": 7,
+      "insert_tubes": 22,
+      "make_kong": 23,
+      "make_toast": 12,
+      "make_toast_random": 16,
+      "match_and_pick_from_conveyor": 15,
+      "organize_table": 19,
+      "pack_objects_into_box": 11,
+      "pack_objects_into_box_random": 7,
+      "pick_from_conveyor_by_image": 15,
+      "play_Xylophone": 21,
+      "play_stacking_toy": 5,
+      "play_tic_tac_toe": 24,
+      "plug_in_charger": 5,
+      "pour_balls_into_vase": 22,
+      "pour_by_language": 19,
+      "pour_liquid_into_cup": 16,
+      "pour_liquid_into_cup_random": 19,
+      "press_by_number": 15,
+      "push_T": 32,
+      "push_T_random": 34,
+      "put_bottles_into_dustbin": 26,
+      "solve_equation": 23,
+      "sort_nesting_dolls_by_size": 12,
+      "sort_nesting_dolls_by_size_random": 26,
+      "stack_blocks": 41,
+      "stack_blocks_by_language": 29,
+      "stack_blocks_random": 23,
+      "stack_bowls": 39,
+      "stack_bowls_random": 25,
+      "store_laptop_and_headphones": 1,
+      "store_laptop_and_headphones_random": 3,
+      "swap_T": 21,
+      "swap_blocks": 40,
+      "sweep_blocks": 12,
+      "sweep_blocks_random": 2
+    },
+    "per_task_after": {
+      "align_blocks": 20,
+      "arrange_largest_number": 21,
+      "arrange_largest_number_random": 30,
+      "build_tower": 20,
+      "classify_objects": 36,
+      "classify_objects_by_language": 27,
+      "cover_blocks": 36,
+      "deposit_coin": 38,
+      "fasten_screws": 48,
+      "fill_egg_holder": 38,
+      "fill_pen_holder": 35,
+      "fold_clothes": 48,
+      "fold_clothes_random": 48,
+      "general_pickup": 20,
+      "hang_mugs": 4,
+      "hang_mugs_random": 1,
+      "imitate_sorting_sequence": 32,
+      "insert_key": 18,
+      "insert_tubes": 48,
+      "make_kong": 48,
+      "make_toast": 30,
+      "make_toast_random": 40,
+      "match_and_pick_from_conveyor": 38,
+      "organize_table": 28,
+      "pack_objects_into_box": 28,
+      "pack_objects_into_box_random": 18,
+      "pick_from_conveyor_by_image": 38,
+      "play_Xylophone": 48,
+      "play_stacking_toy": 12,
+      "play_tic_tac_toe": 48,
+      "plug_in_charger": 12,
+      "pour_balls_into_vase": 48,
+      "pour_by_language": 28,
+      "pour_liquid_into_cup": 40,
+      "pour_liquid_into_cup_random": 48,
+      "press_by_number": 22,
+      "push_T": 36,
+      "push_T_random": 36,
+      "put_bottles_into_dustbin": 36,
+      "solve_equation": 34,
+      "sort_nesting_dolls_by_size": 18,
+      "sort_nesting_dolls_by_size_random": 36,
+      "stack_blocks": 20,
+      "stack_blocks_by_language": 36,
+      "stack_blocks_random": 20,
+      "stack_bowls": 20,
+      "stack_bowls_random": 20,
+      "store_laptop_and_headphones": 1,
+      "store_laptop_and_headphones_random": 3,
+      "swap_T": 48,
+      "swap_blocks": 36,
+      "sweep_blocks": 30,
+      "sweep_blocks_random": 2
+    }
+  }
+}
